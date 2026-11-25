@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Catatan Uang Jajan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+
+<body>
+  <main>
+    <h1>💸 Catatan Uang Jajan</h1>
+
+    <div class="card sum">
+      <div class="saldo">Saldo<b id="saldo">Rp0</b></div>
+      <div>Pemasukan<b class="in" id="tin">Rp0</b></div>
+      <div>Pengeluaran<b class="out" id="tout">Rp0</b></div>
+    </div>
+
+    <div class="card">
+      <h2>🎯 Target Menabung</h2>
+      <div id="goalInfo"></div>
+      <div class="bar">
+        <div id="goalBar"></div>
+      </div>
+      <input id="goalName" type="text" placeholder="Nama target (misal: Sepatu)">
+      <input id="goalAmt" type="number" inputmode="numeric" min="0" placeholder="Jumlah target (Rp)">
+      <button class="btn" id="goalSave" type="button">Simpan target</button>
+    </div>
+
+    <div class="card">
+      <div class="seg">
+        <button id="bOut" class="on" type="button">Pengeluaran</button>
+        <button id="bIn" type="button">Pemasukan</button>
+      </div>
+      <input id="amt" type="number" inputmode="numeric" min="0" placeholder="Jumlah (Rp)">
+      <select id="cat"></select>
+      <input id="note" type="text" placeholder="Catatan (opsional)" autocomplete="off">
+      <div id="hint" class="hint"></div>
+      <button class="btn" id="add" type="button">Tambah</button>
+    </div>
+
+    <div class="card chart">
+      <h2>Grafik 6 bulan terakhir</h2>
+      <div id="chart"></div>
+      <div class="leg"><span><i style="background:var(--in)"></i>Pemasukan</span><span><i
+            style="background:var(--out)"></i>Pengeluaran</span></div>
+    </div>
+
+    <div class="card">
+      <h2>Saran AI ✨</h2>
+      <button class="btn" id="ask" type="button">Analisis uang jajanku</button>
+      <div class="ai" id="aiOut"></div>
+    </div>
+
+    <div class="card">
+      <h2>Riwayat</h2>
+      <div id="list"></div>
+    </div>
+  </main>
+
+  <script src="ai.js"></script>
+  <script src="ml.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
