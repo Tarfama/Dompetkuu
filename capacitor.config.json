@@ -1,5 +1,8 @@
 {
   "appId": "com.dompetku.app",
   "appName": "Dompetku",
-  "webDir": "www"
+  "webDir": "www",
+  "server": {
+    "url": "https://tarfama.github.io/Dompetkuu/"
+  }
 }
