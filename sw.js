@@ -2,7 +2,7 @@
    Strategi: coba ambil versi terbaru dari internet, kalau gagal pakai simpanan.
    Kalau kamu menambah file baru, tambahkan juga ke daftar FILES dan naikkan VERSI. */
 var VERSI="dompetku-v1";
-var FILES=["./","index.html","style.css","app.js","ai.js","ml.js","manifest.json","icon-192.png","icon-512.png"];
+var FILES=["./","index.html","style.css","app.js","ai.js","ml.js","splash.js","manifest.json","icon-192.png","icon-512.png"];
 
 self.addEventListener("install",function(e){
   e.waitUntil(caches.open(VERSI).then(function(c){return c.addAll(FILES)}));

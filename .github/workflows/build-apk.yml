@@ -27,7 +27,7 @@ jobs:
           npm init -y
           npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
           mkdir www
-          cp index.html style.css app.js ai.js ml.js manifest.json sw.js icon-192.png icon-512.png www/
+          cp index.html style.css app.js ai.js ml.js splash.js manifest.json sw.js icon-192.png icon-512.png www/
           npx cap add android
           npx cap sync android
 
