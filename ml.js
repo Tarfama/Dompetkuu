@@ -9,7 +9,7 @@ var SEED={
   out:{
     "Makanan":["bakso","mie ayam","nasi goreng","nasi padang","geprek","soto","batagor","seblak","roti","sate","kantin","makan siang"],
     "Minuman":["es teh","kopi","boba","jus","susu","air mineral","es jeruk","teh manis","minuman"],
-    "Jajan":["ciki","gorengan","permen","coklat","cilok","snack","jajan","es krim","cemilan"],
+    "Jajan":["ciki","gorengan","permen","coklat","cilok","snack","jajan","es krim","cemilan", "rokok","pod"],
     "Transport":["angkot","ojek","bensin","parkir","bus","kereta","grab","gojek","ongkos"],
     "Pulsa/Kuota":["pulsa","kuota","paket data","token","wifi","internet"],
     "Hiburan":["bioskop","game","topup","top up","nonton","langganan","karaoke","main","figure","Nonton","Topup","Top Up"],
